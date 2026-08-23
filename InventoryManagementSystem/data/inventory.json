@@ -1,0 +1,33 @@
+{
+    "products": [
+        {
+            "category": "Electronics",
+            "id": 1,
+            "name": "Laptop",
+            "quantity": 15,
+            "unitPrice": 999.99
+        },
+        {
+            "category": "Furniture",
+            "id": 2,
+            "name": "Office Chair",
+            "quantity": 40,
+            "unitPrice": 129.95
+        },
+        {
+            "category": "Electronics",
+            "id": 3,
+            "name": "Mouse",
+            "quantity": 200,
+            "unitPrice": 25.5
+        },
+        {
+            "category": "Accessories",
+            "id": 4,
+            "name": "Water Bottle",
+            "quantity": 120,
+            "unitPrice": 12.99
+        }
+    ],
+    "transactions": []
+}
